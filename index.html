@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 공대야구부 어워즈 투표</title>
+<meta name="description" content="골든글러브·MVP·신인왕 투표">
+<meta property="og:title" content="2026 공대야구부 어워즈 투표">
+<meta property="og:description" content="골든글러브·MVP·신인왕 투표">
+<meta property="og:image" content="https://albert0213.github.io/awards-2026/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f4f8,#0a1226);--card:light-dark(#ffffff,#121c36);--ink:light-dark(#0f1a33,#e8edf7);--mute:light-dark(#5a6478,#a3adc2);--line:light-dark(#dde2ec,#26324f);--field:#0e1d3e;--field2:#1a2c57;--clay:#de5f28;--chalk:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+h1,h2,h3,p,span,small{word-break:keep-all}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--field);color:var(--chalk);position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding-top:36px;padding-bottom:30px}
+header h1{font-size:clamp(34px,6vw,54px);line-height:1.05;margin:0 0 10px}
+header p{margin:0;color:#cdd6ea;font-size:16px}
+header .rec{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
+header .rec b{display:block;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:30px;line-height:1}
+header .rec span{font-size:13px;color:#b3bfd8}
+header .logo{width:180px;height:auto;display:block}
+@media(max-width:640px){header .logo{width:96px;position:absolute;top:16px;right:16px}header h1{padding-right:100px}header .wrap{grid-template-columns:1fr}}
+nav.cats{position:sticky;top:0;z-index:5;background:var(--field2);color:var(--chalk)}
+nav.cats .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.cats a{flex:none;color:var(--chalk);text-decoration:none;padding:9px 14px;border-radius:999px;border:1px solid #ffffff40;font-size:15px;display:flex;gap:6px;align-items:center;min-height:44px}
+nav.cats a.done{background:var(--chalk);color:var(--field);border-color:var(--chalk);font-weight:700}
+nav.cats a.admin{margin-left:auto;background:var(--clay);border-color:var(--clay);font-weight:700}
+.note{margin:18px 0 0;padding:12px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:15px;color:var(--mute)}
+.note.warn{border-color:var(--clay);color:var(--ink)}
+</style>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>2026 시즌 어워즈 투표</h1>
+      <p>공대야구부(서울대학교) 2026 · 부문마다 후보 중 1명을 골라 주세요</p>
+      <div class="rec"><span style="font-size:17px;color:#e8edf7;font-weight:700">스누리그&amp;서울시민리그&amp;종합체육대회 합산 기록</span></div>
+      <p style="margin-top:6px;font-size:15px;color:#b3bfd8">22경기 기준 규정타석은 2.1 × 22 = 46.2타석, 규정이닝은 2 × 22 = 44이닝</p>
+    </div>
+    <img class="logo" src="data:image/jpeg;base64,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" alt="공대야구부 로고" width="240" height="219">
+  </div>
+</header>
+<nav class="cats" aria-label="부문"><div class="wrap" id="nav"></div></nav>
+<div class="wrap"><p class="note" id="status">투표 기능을 불러오는 중이에요…</p></div>
+
+<style>
+section.cat{padding:34px 0 6px;scroll-margin-top:70px}
+section.cat h2{font-size:clamp(28px,4vw,38px);line-height:1.05;margin:0}
+section.cat .sub{color:var(--mute);margin:6px 0 16px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.grid.g6{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1100px){.grid.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid.g6{grid-template-columns:minmax(0,1fr)}}
+.cand{position:relative;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 16px 14px;text-align:left;color:var(--ink);display:flex;flex-direction:column;gap:10px;transition:border-color .15s,transform .15s}
+.cand:hover{border-color:#8fa0c8}
+.cand[aria-checked=true]{border-color:var(--clay);box-shadow:0 0 0 2px var(--clay) inset}
+.cand[disabled]{cursor:default}
+.cand .top{display:flex;gap:12px;align-items:center}
+.cand .no{flex:none;width:52px;height:52px;border-radius:50%;background:var(--field);color:#fff;display:grid;place-items:center;font-family:"Black Han Sans",sans-serif;font-size:22px}
+.cand[aria-checked=true] .no{background:var(--clay)}
+.cand .nm{font-size:21px;font-weight:900;line-height:1.2}
+.cand .pos{font-size:13px;color:var(--mute)}
+.cand .tags{display:flex;flex-wrap:wrap;gap:6px}
+.cand .tags span{font-size:13px;padding:3px 8px;border-radius:6px;background:light-dark(#e6ebf5,#1c2a4d);color:light-dark(#0e1d3e,#d3dcf0);font-weight:500}
+.cand .tags span.hot{background:var(--clay);color:#fff}
+.cand .tags span.reg{background:transparent;border:1.5px solid currentColor;color:light-dark(#0e1d3e,#d3dcf0);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.stats div{background:var(--card);padding:6px 8px}
+.stats small{display:block;font-size:13px;color:var(--mute);line-height:1.2}
+.stats b{font-size:17px;font-variant-numeric:tabular-nums}
+.lbl{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:-4px}
+.pick{position:absolute;top:12px;right:12px;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:900}
+.cand[aria-checked=true] .pick{background:var(--clay);border-color:var(--clay)}
+.foot{font-size:13px;color:var(--mute);margin:26px 0 0}
+</style>
+<main class="wrap" id="ballot"></main>
+
+<style>
+.bar{position:sticky;bottom:0;z-index:5;background:var(--field);color:#fff;margin-top:34px}
+.bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.bar .msg{font-size:15px}
+.bar .msg b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:22px;margin-right:6px}
+.btn{min-height:48px;padding:0 22px;border-radius:10px;border:0;background:var(--clay);color:#fff;font-weight:700;font-size:16px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;border:1px solid #ffffff80}
+</style>
+<div class="bar" id="bar"><div class="wrap"><div class="msg" id="barMsg"><b>0 / 5</b>부문 선택</div><button class="btn" id="submit" disabled>투표 제출</button></div></div>
+
+<style>
+#results{display:none;padding-top:30px;padding-bottom:40px}
+#results.on{display:block}
+#results h2{font-size:clamp(28px,4vw,38px);margin:0}
+.rtop{display:flex;justify-content:space-between;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:8px}
+.rtop .act{display:flex;gap:8px;flex-wrap:wrap}
+.rtop .btn{background:var(--field);min-height:44px}
+.rtop .btn.warn{background:var(--clay)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin-top:16px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.rcard h3{margin:0 0 10px;font-size:18px}
+.row{display:grid;grid-template-columns:5.5em minmax(0,1fr) 6.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.row .tr{height:22px;background:light-dark(#e8ecf4,#1c2a4d);border-radius:6px;overflow:hidden}
+.row .fl{height:100%;background:var(--field2);border-radius:6px}
+.row.win .fl{background:var(--clay)}
+.row.win .nm{font-weight:900}
+.row .ct{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.big{font-family:"Black Han Sans",sans-serif;font-size:44px;line-height:1}
+</style>
+<section class="wrap" id="results" aria-live="polite">
+  <div class="rtop">
+    <div><h2>투표 결과</h2><div style="color:var(--mute)">관리자 주소로 연 경우에만 보이는 화면이에요</div></div>
+    <div class="act"><button class="btn" id="reloadRes">새로고침</button><button class="btn" id="copyRes">결과 복사</button><button class="btn warn" id="toggleClose">투표 마감하기</button><button class="btn" id="backVote">투표 화면</button></div>
+  </div>
+  <div style="display:flex;gap:28px;flex-wrap:wrap;margin-top:10px"><div><div class="big" id="nBallots">0</div><small style="color:var(--mute)">제출된 투표</small></div><div><div class="big" id="closedTxt">진행 중</div><small style="color:var(--mute)">상태</small></div></div>
+  <div class="rgrid" id="rgrid"></div>
+</section>
+
+<div class="wrap"><p class="foot">기록 출처: 게임원 공대야구부(서울대학교) 2026 팀 기록(13경기) + snubaseball.com 2026 종합체육대회(몽키스패너즈 5경기, 공화공 3경기, 공대야구부 명단 선수만) + sleague.or.kr 2026 서울시민리그 토요리그 3조 예선(5경기). * 표시(타점·도루·승패·세이브·방어율)는 종합체육대회 사이트에 기록이 없어 게임원과 서울시민리그 기록만이에요. 방어율은 게임원과 같은 7이닝 기준. 팀 경기 수는 게임원 13 + 종합체육대회 4 + 서울시민리그 5 = 22경기, 규정타석은 경기당 2.1타석 × 22경기 = 46.2타석, 규정이닝은 경기당 2이닝 × 22경기 = 44이닝. 포지션은 게임원·서울시민리그 박스스코어의 수비 위치 출전 횟수예요. 투표는 익명으로 저장돼요. 한 사람당 한 번만 투표해 주세요.</p></div>
+<div style="height:24px"></div>
+
+<script>
+{
+const H={
+ "민승기":{no:33,G:16,PA:53,AVG:".405",OBP:".547",SLG:".622",OPS:"1.169",H:15,RBI:10,R:15,SB:9},
+ "이민혁":{no:63,G:12,PA:37,AVG:".480",OBP:".649",SLG:".640",OPS:"1.289",H:12,RBI:3,R:15,SB:8},
+ "장기환":{no:92,G:10,PA:29,AVG:".375",OBP:".483",SLG:".625",OPS:"1.108",H:9,RBI:3,R:6,SB:4},
+ "유기헌":{no:16,G:17,PA:53,AVG:".341",OBP:".472",SLG:".415",OPS:".886",H:14,RBI:7,R:13,SB:16},
+ "고광민":{no:35,G:20,PA:54,AVG:".333",OBP:".389",SLG:".396",OPS:".785",H:16,RBI:14,R:15,SB:9},
+ "문중협":{no:5,G:21,PA:61,AVG:".378",OBP:".541",SLG:".600",OPS:"1.141",H:17,RBI:7,R:17,SB:5},
+ "허준영":{no:31,G:21,PA:62,AVG:".327",OBP:".452",SLG:".347",OPS:".799",H:16,RBI:11,R:18,SB:17},
+ "신준호":{no:47,G:10,PA:24,AVG:".200",OBP:".500",SLG:".333",OPS:".833",H:3,RBI:4,R:9,SB:1},
+ "최현우":{no:11,G:10,PA:24,AVG:".278",OBP:".458",SLG:".333",OPS:".792",H:5,RBI:7,R:5,SB:4},
+ "남진영":{no:71,G:12,PA:24,AVG:".091",OBP:".167",SLG:".091",OPS:".258",H:2,RBI:2,R:4,SB:2},
+ "임재원":{no:52,G:11,PA:19,AVG:".143",OBP:".368",SLG:".143",OPS:".511",H:2,RBI:2,R:3,SB:4},
+ "구건비":{no:61,G:6,PA:15,AVG:".273",OBP:".467",SLG:".273",OPS:".739",H:3,RBI:0,R:1,SB:0},
+ "이종우":{no:83,G:5,PA:9,AVG:".333",OBP:".556",SLG:".500",OPS:"1.056",H:2,RBI:2,R:3,SB:0},
+ "김윤상":{no:41,G:7,PA:11,AVG:".000",OBP:".182",SLG:".000",OPS:".182",H:0,RBI:0,R:1,SB:1},
+ "김민후":{no:51,G:3,PA:6,AVG:".200",OBP:".333",SLG:".200",OPS:".533",H:1,RBI:0,R:0,SB:0},
+ "김동주":{no:18,G:4,PA:6,AVG:".000",OBP:".500",SLG:".000",OPS:".500",H:0,RBI:2,R:1,SB:2}
+};
+const P={
+ "김동주":{G:15,W:4,L:3,SV:0,IP:"56.0",SO:77,R:64,ERA:"4.81"},
+ "전희호":{G:8,W:2,L:5,SV:0,IP:"26.0",SO:30,R:59,ERA:"10.50"},
+ "민승기":{G:3,W:2,L:1,SV:0,IP:"9.1",SO:5,R:13,ERA:"7.50"},
+ "이은섭":{G:4,W:0,L:0,SV:0,IP:"8.2",SO:10,R:15,ERA:"16.33"},
+ "이종우":{G:2,W:0,L:0,SV:0,IP:"1.2",SO:3,R:2,ERA:"10.50"}
+};
+const NO={"전희호":56,"이은섭":25};
+const CATS=[
+ {id:"inf",t:"내야 골든글러브",s:"1루·2루·3루·유격수·포수로 주로 나선 선수",mode:"bat",list:[
+  {n:"민승기",pos:"1루 4 · 좌익 3 · 우익 1경기",tags:["타율 1위 .405","OPS 1위 1.169","홈런 공동 1위 1"],hot:[0,1,2]},
+  {n:"이민혁",pos:"3루수 7경기",tags:["타율 .480","출루율 .649","2루타 2위 4"]},
+  {n:"고광민",pos:"2루수 5 · 포수 3 · 유격수 3경기",tags:["타점 1위 14","안타 공동 2위 16"],hot:[0]},
+  {n:"유기헌",pos:"유격수 5 · 2루수 4경기",tags:["도루 2위 16","타율 3위 .341"]}]},
+ {id:"out",t:"외야 골든글러브",s:"좌익·중견·우익수로 주로 나선 선수",mode:"bat",list:[
+  {n:"문중협",pos:"중견 6 · 좌익 3 · 포수 3경기",tags:["안타 1위 17","2루타 1위 8","볼넷 1위 15"],hot:[0,1,2]},
+  {n:"허준영",pos:"중견 7 · 좌익 5 · 3루 2경기",tags:["득점 1위 18","도루 1위 17","타점 2위 11"],hot:[0,1]},
+  {n:"신준호",pos:"좌익 1 · 중견 1 · 지명 2경기",tags:["출루율 .500","득점 9"]},
+  {n:"최현우",pos:"우익 3 · 좌익 2경기",tags:["타점 7","출루율 .458"]}]},
+ {id:"pit",t:"투수 골든글러브",s:"마운드에 오른 투수",mode:"pit",list:[
+  {n:"김동주",pos:"선발 · 유일한 규정이닝 투수",tags:["탈삼진 1위 77","이닝 1위 56.0","다승 1위 4"],hot:[0,1,2]},
+  {n:"전희호",pos:"투수 8경기",tags:["탈삼진 2위 30","이닝 2위 26.0","다승 공동 2위 2"]},
+  {n:"민승기",pos:"투수 3경기",tags:["다승 공동 2위 2","이닝 3위 9.1"]},
+  {n:"이은섭",pos:"투수 4경기",tags:["이닝 4위 8.2","탈삼진 10"]}]},
+ {id:"mvp",t:"MVP",s:"전체 선수 중 시즌 최고의 선수 · 골든글러브와 중복 수상 가능 (배번순)",mode:"both",list:[
+  {n:"민승기",pos:"1루수·외야수·투수",tags:["홈런 공동 1위 1", "타율 1위 .405", "출루율 1위 .547", "장타율 1위 .622", "OPS 1위 1.169", "2위: 볼넷 · 다승(공동)"],hot:[0, 1, 2, 3, 4]},
+  {n:"문중협",pos:"중견수·좌익수·포수",tags:["안타 1위 17", "2루타 1위 8", "볼넷 1위 15", "2위: 득점 · 타율 · 출루율 · 장타율 · OPS"],hot:[0, 1, 2]},
+  {n:"유기헌",pos:"유격수·2루수",tags:["2위: 도루"],hot:[]},
+  {n:"김동주",pos:"투수",tags:["다승 1위 4", "탈삼진 1위 77", "이닝 1위 56.0"],hot:[0, 1, 2]},
+  {n:"허준영",pos:"중견수·좌익수",tags:["득점 1위 18", "도루 1위 17", "2위: 안타(공동) · 타점"],hot:[0, 1]},
+  {n:"고광민",pos:"2루수·포수·유격수",tags:["타점 1위 14", "2위: 안타(공동)"],hot:[0]},
+  {n:"이민혁",pos:"3루수",tags:["2위: 2루타", "OPS 1.289 (37타석)"],hot:[]},
+  {n:"장기환",pos:"포수·중견수",tags:["홈런 공동 1위 1"],hot:[0]}]},
+ {id:"roy",t:"신인왕",s:"2026시즌에 처음 팀 기록이 생긴 선수",mode:"bat",list:[
+  {n:"이종우",pos:"지명타자 · 투수",tags:["타율 .333","투수 2경기"]},
+  {n:"임재원",pos:"우익수 4 · 좌익 1 · 2루 1경기",tags:["11경기 출전","출루율 .368"]},
+  {n:"남진영",pos:"2루수 6 · 지명 3경기",tags:["12경기 출전"]},
+  {n:"구건비",pos:"우익수 2 · 좌익수 1경기",tags:["종체 한 경기 3안타","출루율 .467"]},
+  {n:"김윤상",pos:"3루수 2 · 2루수 1경기",tags:["7경기 출전","세 대회 모두 출전"]},
+  {n:"김민후",pos:"유격수 1 · 지명 1경기",tags:["3경기 출전","세 대회 모두 출전"]}]}
+];
+{const gp=(n,m)=>m==="pit"?P[n].G:Math.max(H[n]?H[n].G:0,P[n]?P[n].G:0);const outs=n=>{const[a,b]=P[n].IP.split(".");return +a*3+ +b};const ops=n=>H[n]?parseFloat(H[n].OPS):0;
+CATS.forEach(c=>c.list.sort((a,b)=>c.mode==="pit"?(outs(b.n)-outs(a.n))||(gp(b.n,c.mode)-gp(a.n,c.mode)):(gp(b.n,c.mode)-gp(a.n,c.mode))||(ops(b.n)-ops(a.n))));}
+CATS.find(c=>c.id==="mvp").list.sort((a,b)=>H[a.n].no-H[b.n].no);
+const $=s=>document.querySelector(s);
+const REG_PA=2.1*22, REG_OUTS=2*22*3;
+const regIP=n=>{if(!P[n])return false;const[x,y]=P[n].IP.split(".");return (+x*3+ +y)>=REG_OUTS};const regPA=n=>!!H[n]&&H[n].PA>=REG_PA;
+const regTag=(n,mode)=>{const b=t=>`<span class="reg">${t}</span>`;if(mode==="pit")return regIP(n)?b("규정이닝"):"";if(regPA(n))return b("규정타석");if(mode==="both"&&regIP(n))return b("규정이닝");return "";};
+const num=n=>(H[n]&&H[n].no)??NO[n]??"";
+function batGrid(h){return `<div class="stats"><div><small>타율</small><b>${h.AVG}</b></div><div><small>출루율</small><b>${h.OBP}</b></div><div><small>장타율</small><b>${h.SLG}</b></div><div><small>OPS</small><b>${h.OPS}</b></div><div><small>경기·타석</small><b>${h.G}·${h.PA}</b></div><div><small>안타</small><b>${h.H}</b></div><div><small>타점*</small><b>${h.RBI}</b></div><div><small>득점</small><b>${h.R}</b></div><div><small>도루*</small><b>${h.SB}</b></div></div>`}
+function pitGrid(p){return `<div class="stats"><div><small>경기</small><b>${p.G}</b></div><div><small>이닝</small><b>${p.IP}</b></div><div><small>탈삼진</small><b>${p.SO}</b></div><div><small>실점</small><b>${p.R}</b></div><div><small>승-패-세*</small><b>${p.W}-${p.L}-${p.SV}</b></div><div><small>방어율*</small><b>${p.ERA}</b></div></div>`}
+function cardStats(c,mode){
+ const h=H[c.n],p=P[c.n];
+ if(mode==="pit") return pitGrid(p);
+ if(mode==="both"){let s="";if(h&&h.PA>=10)s+=`<div class="lbl">타격</div>`+batGrid(h);if(p)s+=`<div class="lbl">투구</div>`+pitGrid(p);return s;}
+ return batGrid(h)+(p&&c.n==="이종우"?`<div class="lbl">투구</div>`+pitGrid(p):"");
+}
+$("#ballot").innerHTML=CATS.map(cat=>`<section class="cat" id="${cat.id}"><h2>${cat.t}</h2><p class="sub">${cat.s}</p><div class="grid g${cat.list.length}" role="radiogroup" aria-label="${cat.t}">${cat.list.map(c=>`<button class="cand" role="radio" aria-checked="false" data-cat="${cat.id}" data-n="${c.n}"><span class="pick" aria-hidden="true">✓</span><div class="top"><div class="no">${num(c.n)}</div><div><div class="nm">${c.n}</div><div class="pos">${c.pos}</div></div></div><div class="tags">${regTag(c.n,cat.mode)}${c.tags.map((t,i)=>`<span class="${(c.hot||[]).includes(i)?"hot":""}">${t}</span>`).join("")}</div>${cardStats(c,cat.mode)}</button>`).join("")}</div></section>`).join("");
+const nav=$("#nav");
+nav.innerHTML=CATS.map(c=>`<a href="#${c.id}" data-cat="${c.id}">${c.t}</a>`).join("")+`<a href="#" class="admin" id="adminLink" hidden>결과 보기</a>`;
+nav.querySelectorAll("a[data-cat]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();document.getElementById(a.dataset.cat).scrollIntoView({behavior:"smooth"});}));
+
+const API_URL="https://script.google.com/macros/s/AKfycbwCh9dZlhWKijEg-Grk86jXNJekVdSw2PswbJDtkq9Zy3TsDD6ZoG1sWtBwnwk3o5UK/exec";
+const ADMIN=(new URLSearchParams(location.search).get("admin")||"").replace(/[^A-Za-z0-9]/g,"");
+async function api(action,data){const r=await fetch(API_URL,{method:"POST",credentials:"omit",body:JSON.stringify({action,...(data||{})})});if(!r.ok)throw new Error("HTTP "+r.status);const j=await r.json();if(j&&j.ok===false&&(action==="results"||action==="setClosed"))throw new Error(j.message||"error");return j;}
+const call=(fn,...a)=>fn==="getState"?api("state"):fn==="submitVote"?api("submit",{picks:a[0]}):fn==="getResults"?api("results",{key:a[0]}):fn==="setClosed"?api("setClosed",{key:a[0],closed:a[1]}):Promise.reject(new Error("unknown"));
+let picks={},submitted=false,closed=false,busy=false,ballots=[];
+const valid=(cat,n)=>{const c=CATS.find(x=>x.id===cat);return !!c&&c.list.some(x=>x.n===n)};
+function paint(){
+ const lock=closed||submitted;
+ document.querySelectorAll(".cand").forEach(b=>{b.setAttribute("aria-checked",String(picks[b.dataset.cat]===b.dataset.n));b.disabled=lock;});
+ nav.querySelectorAll("a[data-cat]").forEach(a=>a.classList.toggle("done",!!picks[a.dataset.cat]));
+ const k=CATS.filter(c=>picks[c.id]).length,sb=$("#submit"),m=$("#barMsg");
+ if(submitted){m.innerHTML="<b>제출 완료</b>투표해 주셔서 감사해요";sb.disabled=true;sb.textContent="제출됨";return;}
+ if(closed){m.innerHTML="<b>마감</b>투표가 마감됐어요";sb.disabled=true;sb.textContent="투표 마감";return;}
+ m.innerHTML=`<b>${k} / 5</b>${k<5?"부문 선택 · 모든 부문을 골라야 제출돼요":"모두 선택했어요"}`;
+ sb.disabled=k<5||busy;sb.textContent=busy?"저장 중…":"투표 제출";
+}
+document.querySelectorAll(".cand").forEach(b=>b.addEventListener("click",()=>{if(closed||submitted)return;picks[b.dataset.cat]=b.dataset.n;paint();const i=CATS.findIndex(c=>c.id===b.dataset.cat);
+ if(i<CATS.length-1)setTimeout(()=>document.getElementById(CATS[i+1].id).scrollIntoView({behavior:"smooth"}),250);}));
+function status(t,warn){const s=$("#status");s.textContent=t;s.classList.toggle("warn",!!warn);s.hidden=!t;}
+$("#submit").addEventListener("click",async()=>{
+ if(busy||closed||submitted)return;
+ if(CATS.some(c=>!picks[c.id]))return;
+ busy=true;paint();
+ try{const r=await call("submitVote",{...picks});
+  if(r&&r.ok){submitted=true;status("투표가 제출됐어요. 감사합니다!");window.scrollTo({top:0,behavior:"smooth"});}
+  else{if(r&&r.closed)closed=true;status((r&&r.message)||"저장하지 못했어요.",true);}}
+ catch(e){status("서버에 저장하지 못했어요. 잠시 후 다시 눌러 주세요.",true);}
+ busy=false;paint();
+});
+function tally(){
+ const T={};CATS.forEach(c=>{T[c.id]={};c.list.forEach(x=>T[c.id][x.n]=0)});
+ ballots.forEach(b=>CATS.forEach(c=>{const v=b[c.id];if(typeof v==="string"&&valid(c.id,v))T[c.id][v]++;}));
+ return T;
+}
+const esc=v=>String(v).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+function drawResults(){
+ const T=tally(),n=ballots.length;
+ $("#nBallots").textContent=n;$("#closedTxt").textContent=closed?"마감":"진행 중";
+ $("#toggleClose").textContent=closed?"투표 다시 열기":"투표 마감하기";
+ $("#rgrid").innerHTML=CATS.map(c=>{const rows=Object.entries(T[c.id]).sort((a,b)=>b[1]-a[1]);const top=rows[0][1];
+  return `<div class="rcard"><h3>${c.t}</h3>${rows.map(([nm,v])=>`<div class="row ${v>0&&v===top?"win":""}"><span class="nm">${esc(nm)}</span><div class="tr"><div class="fl" style="width:${n?Math.round(v/n*100):0}%"></div></div><span class="ct">${v}표 ${n?Math.round(v/n*100):0}%</span></div>`).join("")}</div>`}).join("");
+}
+async function loadResults(){try{const r=await call("getResults",ADMIN);ballots=r.ballots||[];closed=!!r.closed;drawResults();paint();}catch(e){$("#rgrid").textContent="결과를 불러오지 못했어요. 관리자 주소가 맞는지 확인해 주세요.";}}
+function showResults(on){$("#results").classList.toggle("on",on);$("#ballot").hidden=on;$("#bar").hidden=on;if(on){drawResults();loadResults();window.scrollTo({top:0});}}
+$("#backVote").addEventListener("click",()=>showResults(false));
+$("#reloadRes").addEventListener("click",loadResults);
+$("#copyRes").addEventListener("click",async()=>{const T=tally();const txt=`2026 공대야구부 어워즈 투표 결과 (총 ${ballots.length}표)\n`+CATS.map(c=>c.t+": "+Object.entries(T[c.id]).sort((a,b)=>b[1]-a[1]).map(([n,v])=>`${n} ${v}`).join(", ")).join("\n");try{await navigator.clipboard.writeText(txt);$("#copyRes").textContent="복사됨";}catch(e){$("#copyRes").textContent="복사 실패";}setTimeout(()=>$("#copyRes").textContent="결과 복사",1500);});
+$("#toggleClose").addEventListener("click",async()=>{const b=$("#toggleClose");b.disabled=true;try{const r=await call("setClosed",ADMIN,!closed);closed=!!r.closed;drawResults();paint();}catch(e){b.textContent="변경 실패";}b.disabled=false;});
+if(ADMIN){const a=$("#adminLink");a.hidden=false;a.addEventListener("click",e=>{e.preventDefault();showResults(true);});}
+paint();
+call("getState").then(r=>{closed=!!(r&&r.closed);paint();status(closed?"투표가 마감됐어요. 후보 기록은 계속 볼 수 있어요.":"",closed);if(ADMIN)showResults(true);}).catch(()=>status("투표 서버에 연결하지 못했어요. 페이지를 새로고침해 주세요.",true));
+}
+</script>
+</body>
+</html>

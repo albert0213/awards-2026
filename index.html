@@ -92,9 +92,9 @@ section.cat .sub{color:var(--mute);margin:6px 0 16px;font-size:15px}
 
 /* 모바일: PC 카드(290px 폭) 배치를 그대로 같은 비율로 축소해서 2열 */
 @media(max-width:560px){
-.wrap{padding:0 14px}
-.grid,.grid.g6{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.cand{zoom:var(--cz,.6)}
+.wrap{padding:0 10px}
+.grid,.grid.g6{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.cand{zoom:var(--cz,.6);padding:12px 12px 11px}
 .cand .stats{gap:calc(1.6px / var(--cz,.6))}
 .cand{border-width:calc(2px / var(--cz,.6))}
 }
@@ -279,7 +279,7 @@ paint();
 call("getState").then(r=>{closed=!!(r&&r.closed);paint();status(closed?"투표가 마감됐어요. 후보 기록은 계속 볼 수 있어요.":"",closed);if(ADMIN)showResults(true);}).catch(()=>status("투표 서버에 연결하지 못했어요. 페이지를 새로고침해 주세요.",true));
 }
 
-(function(){const D=290;function fit(){const g=document.querySelector('#ballot .grid');if(!g)return;const gap=parseFloat(getComputedStyle(g).columnGap)||0;const w=(g.clientWidth-gap)/2;document.documentElement.style.setProperty('--cz',Math.min(1,w/D).toFixed(4));}addEventListener('resize',fit);fit();})();
+(function(){const D=282;function fit(){const g=document.querySelector('#ballot .grid');if(!g)return;const gap=parseFloat(getComputedStyle(g).columnGap)||0;const w=(g.clientWidth-gap)/2;document.documentElement.style.setProperty('--cz',Math.min(1,w/D).toFixed(4));}addEventListener('resize',fit);fit();})();
 </script>
 </body>
 </html>

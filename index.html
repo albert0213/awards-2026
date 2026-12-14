@@ -89,12 +89,22 @@ section.cat .sub{color:var(--mute);margin:6px 0 16px;font-size:15px}
 .pick{position:absolute;top:12px;right:12px;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:900}
 .cand[aria-checked=true] .pick{background:var(--clay);border-color:var(--clay)}
 .foot{font-size:13px;color:var(--mute);margin:26px 0 0}
+
+/* 모바일: PC 카드(290px 폭) 배치를 그대로 같은 비율로 축소해서 2열 */
+@media(max-width:560px){
+.wrap{padding:0 14px}
+.grid,.grid.g6{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cand{zoom:var(--cz,.6)}
+.cand .stats{gap:calc(1.6px / var(--cz,.6))}
+.cand{border-width:calc(2px / var(--cz,.6))}
+}
 </style>
 <main class="wrap" id="ballot"></main>
 
 <style>
 .bar{position:sticky;bottom:0;z-index:5;background:var(--field);color:#fff;margin-top:34px}
-.bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.bar .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px;flex-wrap:nowrap}
+.bar .btn{flex:none}
 .bar .msg{font-size:15px}
 .bar .msg b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:22px;margin-right:6px}
 .btn{min-height:48px;padding:0 22px;border-radius:10px;border:0;background:var(--clay);color:#fff;font-weight:700;font-size:16px}
@@ -229,7 +239,7 @@ function paint(){
  const k=CATS.filter(c=>picks[c.id]).length,sb=$("#submit"),m=$("#barMsg");
  if(submitted){m.innerHTML="<b>제출 완료</b>투표해 주셔서 감사해요";sb.disabled=true;sb.textContent="제출됨";return;}
  if(closed){m.innerHTML="<b>마감</b>투표가 마감됐어요";sb.disabled=true;sb.textContent="투표 마감";return;}
- m.innerHTML=`<b>${k} / 5</b>${k<5?"부문 선택 · 모든 부문을 골라야 제출돼요":"모두 선택했어요"}`;
+ m.innerHTML=`<b>${k} / 5</b>${k<5?"부문 선택":"모두 선택했어요"}`;
  sb.disabled=k<5||busy;sb.textContent=busy?"저장 중…":"투표 제출";
 }
 document.querySelectorAll(".cand").forEach(b=>b.addEventListener("click",()=>{if(closed||submitted)return;picks[b.dataset.cat]=b.dataset.n;paint();const i=CATS.findIndex(c=>c.id===b.dataset.cat);
@@ -268,6 +278,8 @@ if(ADMIN){const a=$("#adminLink");a.hidden=false;a.addEventListener("click",e=>{
 paint();
 call("getState").then(r=>{closed=!!(r&&r.closed);paint();status(closed?"투표가 마감됐어요. 후보 기록은 계속 볼 수 있어요.":"",closed);if(ADMIN)showResults(true);}).catch(()=>status("투표 서버에 연결하지 못했어요. 페이지를 새로고침해 주세요.",true));
 }
+
+(function(){const D=290;function fit(){const g=document.querySelector('#ballot .grid');if(!g)return;const gap=parseFloat(getComputedStyle(g).columnGap)||0;const w=(g.clientWidth-gap)/2;document.documentElement.style.setProperty('--cz',Math.min(1,w/D).toFixed(4));}addEventListener('resize',fit);fit();})();
 </script>
 </body>
 </html>
